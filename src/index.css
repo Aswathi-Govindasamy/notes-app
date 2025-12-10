@@ -1,0 +1,42 @@
+/* Import Tailwind’s layers */
+@import "tailwindcss";
+
+/* Optional: Custom base styles (applied before components/utilities) */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+  }
+}
+
+/* Optional: Custom components (your reusable classes) */
+@layer components {
+  .btn-primary {
+    @apply px-4 py-2 bg-blue-600 text-white font-medium rounded-lg hover:bg-blue-700 transition;
+  }
+
+  .btn-secondary {
+    @apply px-4 py-2 bg-gray-100 text-gray-800 rounded-lg hover:bg-gray-200 transition;
+  }
+
+  .note-card {
+    @apply bg-white rounded-2xl p-4 shadow hover:shadow-lg border border-transparent hover:border-slate-100 transition;
+  }
+
+  .tag-chip {
+    @apply text-xs px-2 py-1 rounded-full bg-slate-100 text-slate-700;
+  }
+}
+
+/* Optional: Custom utilities */
+@layer utilities {
+  .line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
